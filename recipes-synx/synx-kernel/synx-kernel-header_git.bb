@@ -1,11 +1,9 @@
 inherit autotools
 
+DESCRIPTION = "SYNX FRAMEWORK DRIVER"
 
-HOMEPAGE         = "http://support.cdmatech.com"
 LICENSE = "GPL-2.0"
 LIC_FILES_CHKSUM = "file://synx_header.h;beginline=2;endline=4;md5=0c8a14e1cdcc238dcab7cc9dfdc23cba"
-DESCRIPTION = "${SYNX FRAMEWORK DRIVER}"
-
 
 FILESPATH =+ "${WORKSPACE}/synx-kernel:"
 SRC_URI  = "file://include/uapi/synx/media"
