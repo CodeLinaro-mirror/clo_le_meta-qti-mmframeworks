@@ -3,8 +3,8 @@ inherit module
 SUMMARY = "QCOM SYNX Driver"
 DESCRIPTION = "SYNX FRAMEWORK DRIVER"
 
-LICENSE          = "GPL-2.0"
-LIC_FILES_CHKSUM = "file://msm/synx/synx_api.h;beginline=2;endline=4;md5=a64ad19e08299d458a6a74ea0c4f61e3"
+LICENSE          = "GPL-2.0-only"
+LIC_FILES_CHKSUM = "file://${COMMON_LICENSE_DIR}/${LICENSE};md5=801f80980d171dd6425610833a22dbe6"
 
 FILESPATH   =+ "${WORKSPACE}:"
 SRC_URI = "file://synx-kernel/"
