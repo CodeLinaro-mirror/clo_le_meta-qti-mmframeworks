@@ -15,3 +15,6 @@ S = "${WORKDIR}/synx-kernel"
 # "kernel-module-" prefix as required by the oe-core build environment.
 
 RPROVIDES_${PN} += "kernel-module-synx-kernel"
+
+#load ipclite and synx-driver on boot time
+KERNEL_MODULE_AUTOLOAD += "ipclite_stub synx-driver"
