@@ -3,5 +3,5 @@ PACKAGE_ARCH = "${MACHINE_ARCH}"
 
 PACKAGES = "${PN}"
 
-RDEPENDS:${PN}:append = " synx-kernel "
+RDEPENDS:${PN} += " synx-kernel "
 
