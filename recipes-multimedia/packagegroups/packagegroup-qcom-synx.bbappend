@@ -3,5 +3,8 @@ PACKAGE_ARCH = "${MACHINE_ARCH}"
 
 PACKAGES = "${PN}"
 
-RDEPENDS:${PN} += " synx-kernel "
+RDEPENDS:${PN} += " \
+    synx-kernel \
+    synx-devicetree \
+    "
 
