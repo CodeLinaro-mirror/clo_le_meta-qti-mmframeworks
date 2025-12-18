@@ -21,6 +21,9 @@ do_install() {
     install -d ${D}/${includedir}
     install -m 0755 ${S}/msm/synx/synx_api.h -D ${D}/${includedir}
     install -m 0755 ${S}/msm/synx/synx_err.h -D ${D}/${includedir}
+    if [ -f "${S}/msm/synx/synx_extension_api.h" ]; then
+    install -m 0755 ${S}/msm/synx/synx_extension_api.h -D ${D}/${includedir}
+    fi
     install -m 0755 ${S}/include/uapi/synx/media/*.h -D ${D}/${includedir}
     install -d -p ${D}${includedir}/dt-bindings
     install ${S}/dt-bindings/*.h ${D}${includedir}/dt-bindings
