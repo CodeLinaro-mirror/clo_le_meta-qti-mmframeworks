@@ -9,7 +9,7 @@ LIC_FILES_CHKSUM = "file://${COMMON_LICENSE_DIR}/${LICENSE};md5=801f80980d171dd6
 #DEPENDS += "virtual/kernel"
 #####Add for DDK
 DDK_BUILD ?= "false"
-DEPENDS += "${@bb.utils.contains('DDK_BUILD', 'false', 'virtual/kernel', '', d)}"
+DEPENDS += "${@bb.utils.contains('DDK_BUILD', 'false', 'virtual/kernel', 'rsync-native', d)}"
 OVERRIDES:append = "${@':ddk_build' if d.getVar('DDK_BUILD') == 'true' else ''}"
 
 FILESEXTRAPATHS:prepend := "${WORKSPACE}:"
